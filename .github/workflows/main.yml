@@ -10,7 +10,7 @@ jobs:
     env:
       YOCTO_VERSION: ${{ matrix.branch.version }}
       YOCTO_BRANCH: ${{ matrix.branch.distro }}
-    runs-on: self-hosted
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v2
         with:
